@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers - MasterD</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <h1>MasterD</h1>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="careers.html" class="active">Careers</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Careers at MasterD</h1>
+            <p>Join Our Team of Innovative Engineers and Designers</p>
+        </div>
+    </section>
+
+    <!-- Careers Content -->
+    <section class="careers-content">
+        <div class="container">
+            <div class="careers-intro">
+                <h2>Why Work at MasterD?</h2>
+                <p>At MasterD, we're building the future of electronic design and manufacturing. We're looking for talented, passionate individuals who want to make a difference in the world of technology. Join us and be part of a team that's creating innovative solutions for clients around the globe.</p>
+            </div>
+
+            <div class="benefits-section">
+                <h2>Benefits & Perks</h2>
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <h3>Competitive Salary</h3>
+                        <p>We offer competitive compensation packages that reflect your skills and experience.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <h3>Health Insurance</h3>
+                        <p>Comprehensive health, dental, and vision insurance for you and your family.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <h3>Professional Development</h3>
+                        <p>Continuous learning opportunities, training programs, and conference attendance.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <h3>Flexible Work Schedule</h3>
+                        <p>Work-life balance with flexible hours and remote work options.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <h3>State-of-the-Art Facilities</h3>
+                        <p>Work with the latest tools, equipment, and technology in modern facilities.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <h3>Team Environment</h3>
+                        <p>Collaborative culture with supportive colleagues and mentorship opportunities.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="career-application">
+                <h2>Apply for a Position</h2>
+                <p>We're always looking for talented individuals to join our team. Submit your application below and we'll get back to you soon.</p>
+                
+                <form class="career-form" id="careerForm">
+                    <div class="form-group">
+                        <label for="career-name">Full Name *</label>
+                        <input type="text" id="career-name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="career-email">Email Address *</label>
+                        <input type="email" id="career-email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="career-phone">Phone Number *</label>
+                        <input type="tel" id="career-phone" name="phone" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="career-education">Education *</label>
+                        <input type="text" id="career-education" name="education" placeholder="e.g., Bachelor's in Electrical Engineering" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="career-resume">Attach Resume *</label>
+                        <input type="file" id="career-resume" name="resume" accept=".pdf,.doc,.docx" required>
+                        <small>Accepted formats: PDF, DOC, DOCX (Max size: 5MB)</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="career-message">Additional Information</label>
+                        <textarea id="career-message" name="message" rows="4" placeholder="Tell us about yourself, your experience, and why you'd like to join MasterD..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Submit Application</button>
+                    
+                    <div id="careerFormMessage" class="form-message"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MasterD</h3>
+                    <p>Leading provider of electronic design, firmware development, PCB design, and manufacturing solutions.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li>Electronic Design</li>
+                        <li>Firmware Development</li>
+                        <li>PCB Design</li>
+                        <li>Manufacturing</li>
+                        <li>Assembly</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: info@masterd.com</p>
+                    <p>Phone: +1 (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 MasterD. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
